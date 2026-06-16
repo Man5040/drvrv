@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Víctor Rosales Vázquez | Neurocirugía de Vanguardia</title>
+    <meta name="description" content="Página oficial del Dr. Víctor Rosales Vázquez, líder en neurocirugía funcional y estereotáctica. Seminarios, trayectoria y publicaciones.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">⚕</span>
+                <span>Dr. Rosales V.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">Sobre Mí</a></li>
+                <li><a href="#timeline">Trayectoria</a></li>
+                <li><a href="#seminario">Seminario</a></li>
+                <li><a href="#publicaciones">Publicaciones</a></li>
+                <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                    <span class="icon-sun">☀️</span>
+                    <span class="icon-moon">🌙</span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section id="hero" class="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-up">Neurocirugía Funcional & Estereotáctica</div>
+            <h1 class="hero-title animate-fade-up delay-1">
+                Dr. Víctor<br>
+                <span class="hero-highlight">Rosales Vázquez</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-up delay-2">
+                Más de 25 años transformando la neurociencia en México. 
+                Pionero en técnicas de estimulación cerebral profunda y cirugía guiada por imagen.
+            </p>
+            <div class="hero-actions animate-fade-up delay-3">
+                <a href="#seminario" class="btn btn-primary">
+                    <span>Próximo Seminario</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#timeline" class="btn btn-outline">Ver Trayectoria</a>
+            </div>
+            <div class="hero-stats animate-fade-up delay-4">
+                <div class="stat">
+                    <span class="stat-number" data-target="3200">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Cirugías Realizadas</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="87">0</span>
+                    <span class="stat-label">Publicaciones</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="25">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Años de Experiencia</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="14">0</span>
+                    <span class="stat-label">Premios Internacionales</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Descubre más</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <div class="about-image-frame">
+                        <img src="img/dr_rosales.jpg" alt="Dr. Víctor Rosales Vázquez" class="about-image" loading="lazy">
+                    </div>
+                    <div class="about-image-accent"></div>
+                    <div class="about-credentials">
+                        <div class="credential">
+                            <span class="credential-icon">🎓</span>
+                            <div>
+                                <strong>UNAM</strong>
+                                <span>Facultad de Medicina</span>
+                            </div>
+                        </div>
+                        <div class="credential">
+                            <span class="credential-icon">🏥</span>
+                            <div>
+                                <strong>INNN</strong>
+                                <span>Jefe de Neurocirugía</span>
+                            </div>
+                        </div>
+                        <div class="credential">
+                            <span class="credential-icon">🌎</span>
+                            <div>
+                                <strong>Johns Hopkins</strong>
+                                <span>Fellowship 2004</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">Sobre el Doctor</span>
+                    <h2 class="section-title">Una Vida Dedicada a la<br><span class="text-gradient">Neurociencia</span></h2>
+                    <p class="about-text">
+                        El Dr. Víctor Rosales Vázquez es uno de los neurocirujanos más destacados de Latinoamérica. 
+                        Egresado con honores de la Facultad de Medicina de la UNAM, realizó su especialidad en 
+                        Neurocirugía en el Instituto Nacional de Neurología y Neurocirugía "Manuel Velasco Suárez" (INNN), 
+                        donde actualmente funge como Jefe del Departamento de Neurocirugía Funcional.
+                    </p>
+                    <p class="about-text">
+                        Su formación se complementó con una fellowship en Neurocirugía Estereotáctica en el 
+                        Johns Hopkins Hospital (Baltimore, EE.UU.) bajo la tutela del Dr. Frederick Lenz, 
+                        y un posdoctorado en Neuromodulación en el Karolinska Institutet (Estocolmo, Suecia).
+                    </p>
+                    <p class="about-text">
+                        Es miembro titular de la Academia Nacional de Medicina de México, la World Society for 
+                        Stereotactic and Functional Neurosurgery (WSSFN), y Fellow del American College of Surgeons (FACS).
+                    </p>
+                    <div class="about-specialties">
+                        <span class="specialty-tag">Estimulación Cerebral Profunda</span>
+                        <span class="specialty-tag">Radiocirugía Gamma Knife</span>
+                        <span class="specialty-tag">Epilepsia Refractaria</span>
+                        <span class="specialty-tag">Parkinson</span>
+                        <span class="specialty-tag">Dolor Neuropático</span>
+                        <span class="specialty-tag">Neurocirugía Pediátrica</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TIMELINE ========== -->
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Trayectoria Profesional</span>
+                <h2 class="section-title">Línea del <span class="text-gradient">Tiempo</span></h2>
+                <p class="section-subtitle">Un recorrido por los hitos más importantes de una carrera dedicada a la excelencia médica.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">1994</span>
+                        <h3>Médico Cirujano — UNAM</h3>
+                        <p>Egresado con mención honorífica de la Facultad de Medicina, UNAM. Tesis: <em>"Correlación clínico-topográfica de lesiones talámicas en pacientes con dolor central"</em>. Premio Gustavo Baz Prada al mejor promedio generacional.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">1998</span>
+                        <h3>Residencia en Neurocirugía — INNN</h3>
+                        <p>Completó la residencia médica en el Instituto Nacional de Neurología y Neurocirugía "Manuel Velasco Suárez". Formación integral en neurocirugía general, vascular y de base de cráneo bajo la dirección del Dr. Julio Sotelo.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2001</span>
+                        <h3>Alta Especialidad — Neurocirugía Funcional</h3>
+                        <p>Subespecialidad en Neurocirugía Funcional y Estereotáctica en el INNN. Primeras cirugías de estimulación cerebral profunda (DBS) para enfermedad de Parkinson en México, en colaboración con Medtronic.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2004</span>
+                        <h3>Fellowship — Johns Hopkins Hospital</h3>
+                        <p>Fellowship en Estereotaxia y Neuromodulación en el Departamento de Neurocirugía del Johns Hopkins Hospital, Baltimore, EE.UU. Trabajo de investigación en mapeo electrofisiológico intraoperatorio del tálamo.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2007</span>
+                        <h3>Posdoctorado — Karolinska Institutet</h3>
+                        <p>Estancia posdoctoral en el Departamento de Neurociencia Clínica del Karolinska Institutet, Estocolmo. Investigación en nuevos targets para DBS en trastornos obsesivo-compulsivos refractarios.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2010</span>
+                        <h3>Jefe de Neurocirugía Funcional — INNN</h3>
+                        <p>Designado Jefe del Departamento de Neurocirugía Funcional del INNN. Implementación del programa de cirugía de epilepsia con monitoreo invasivo (electrodos de profundidad y grillas subdurales).</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2013</span>
+                        <h3>Premio Nacional de Cirugía</h3>
+                        <p>Galardonado con el Premio Nacional de Cirugía "Dr. Francisco Montes de Oca" por la Academia Mexicana de Cirugía, por su contribución al desarrollo de la neuromodulación en Latinoamérica.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2016</span>
+                        <h3>Miembro de la Academia Nacional de Medicina</h3>
+                        <p>Ingreso como miembro titular a la Academia Nacional de Medicina de México. Discurso de ingreso: <em>"El futuro de la interfaz cerebro-máquina: de la neurocirugía a la neurorrehabilitación"</em>.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2019</span>
+                        <h3>Primer Cirugía con Robot Neuronavegado en México</h3>
+                        <p>Lideró el equipo que realizó la primera cirugía de implantación de electrodos de profundidad asistida por robot (ROSA) en México para evaluación prequirúrgica de epilepsia refractaria.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2022</span>
+                        <h3>Cátedra de Excelencia CONACYT</h3>
+                        <p>Recibió la Cátedra de Excelencia del CONACYT en Neurocirugía. Publicación del libro <em>"Neurocirugía Funcional: Principios y Práctica"</em> (Editorial Médica Panamericana), referencia en programas de residencia de toda Hispanoamérica.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2025</span>
+                        <h3>Director del Centro de Neuromodulación Avanzada</h3>
+                        <p>Fundó y dirige el Centro de Neuromodulación Avanzada del Hospital Ángeles Pedregal, primera unidad en Latinoamérica con sistema de DBS direccional de circuito cerrado (adaptive DBS).</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2026</span>
+                        <h3>Seminario Internacional de Neurocirugía</h3>
+                        <p>Organización y dirección del <strong>1er Seminario Internacional de Neurocirugía Funcional y Neuromodulación</strong> en la Ciudad de México, reuniendo a líderes mundiales del campo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SEMINARIO ========== -->
+    <section id="seminario" class="section seminario-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Evento Destacado</span>
+                <h2 class="section-title">Seminario Internacional de<br><span class="text-gradient">Neurocirugía Funcional</span></h2>
+                <p class="section-subtitle">1er Seminario Internacional de Neurocirugía Funcional y Neuromodulación — Ciudad de México 2026</p>
+            </div>
+
+            <div class="seminario-hero-card">
+                <div class="seminario-date-badge">
+                    <span class="date-day">18-20</span>
+                    <span class="date-month">SEPT</span>
+                    <span class="date-year">2026</span>
+                </div>
+                <div class="seminario-info">
+                    <h3>Fronteras de la Neuromodulación: Del Laboratorio al Quirófano</h3>
+                    <p>Tres días de conferencias magistrales, talleres prácticos y sesiones hands-on con las tecnologías más avanzadas en neurocirugía funcional.</p>
+                    <div class="seminario-meta">
+                        <div class="meta-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Centro Médico Siglo XXI, Ciudad de México</span>
+                        </div>
+                        <div class="meta-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            <span>Cupo limitado: 300 asistentes</span>
+                        </div>
+                        <div class="meta-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                            <span>18, 19 y 20 de Septiembre, 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Countdown -->
+            <div class="countdown-wrapper">
+                <h4 class="countdown-label">El seminario comienza en:</h4>
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="days">00</span>
+                        <span class="countdown-text">Días</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">00</span>
+                        <span class="countdown-text">Horas</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">00</span>
+                        <span class="countdown-text">Minutos</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="seconds">00</span>
+                        <span class="countdown-text">Segundos</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Programa -->
+            <div class="programa-grid">
+                <div class="programa-day">
+                    <div class="programa-day-header">
+                        <span class="programa-day-number">Día 1</span>
+                        <span class="programa-day-date">18 de Septiembre</span>
+                        <span class="programa-day-theme">Fundamentos y Estado del Arte</span>
+                    </div>
+                    <div class="programa-events">
+                        <div class="programa-event">
+                            <span class="event-time">08:30</span>
+                            <div class="event-info">
+                                <strong>Registro y Bienvenida</strong>
+                                <span>Ceremonia de inauguración</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">09:15</span>
+                            <div class="event-info">
+                                <strong>Conferencia Magistral: Historia de la Estereotaxia</strong>
+                                <span>Dr. Víctor Rosales Vázquez — INNN, México</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">10:30</span>
+                            <div class="event-info">
+                                <strong>DBS en Enfermedad de Parkinson: Evidencia 2026</strong>
+                                <span>Dr. Andres Lozano — Toronto Western Hospital, Canadá</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">12:00</span>
+                            <div class="event-info">
+                                <strong>Neuroimagen Funcional para Planeación Quirúrgica</strong>
+                                <span>Dra. Patricia González — Hospital General de México</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">14:30</span>
+                            <div class="event-info">
+                                <strong>Taller: Planeación Estereotáctica con FrameLink</strong>
+                                <span>Sesión práctica — Sala de Simulación</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">17:00</span>
+                            <div class="event-info">
+                                <strong>Mesa Redonda: Ética en Neuromodulación</strong>
+                                <span>Panel multidisciplinario</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="programa-day">
+                    <div class="programa-day-header">
+                        <span class="programa-day-number">Día 2</span>
+                        <span class="programa-day-date">19 de Septiembre</span>
+                        <span class="programa-day-theme">Técnicas Avanzadas</span>
+                    </div>
+                    <div class="programa-events">
+                        <div class="programa-event">
+                            <span class="event-time">08:00</span>
+                            <div class="event-info">
+                                <strong>Cirugía en Vivo: DBS para Distonía</strong>
+                                <span>Dr. Víctor Rosales Vázquez — Transmisión desde quirófano</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">10:00</span>
+                            <div class="event-info">
+                                <strong>Adaptive DBS: Sistemas de Circuito Cerrado</strong>
+                                <span>Dr. Philip Starr — UCSF, Estados Unidos</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">11:30</span>
+                            <div class="event-info">
+                                <strong>LITT y Ablación Láser en Epilepsia</strong>
+                                <span>Dr. Jorge González-Martínez — Cleveland Clinic, EE.UU.</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">14:00</span>
+                            <div class="event-info">
+                                <strong>Taller Hands-On: Robot ROSA para SEEG</strong>
+                                <span>Estaciones de trabajo con cadáver — Anfiteatro</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">16:30</span>
+                            <div class="event-info">
+                                <strong>Ultrasonido Focalizado (FUS) para Temblor</strong>
+                                <span>Dr. Takaomi Taira — Tokyo Women's Medical University</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">18:30</span>
+                            <div class="event-info">
+                                <strong>Cena de Gala & Networking</strong>
+                                <span>Terraza del Centro Médico</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="programa-day">
+                    <div class="programa-day-header">
+                        <span class="programa-day-number">Día 3</span>
+                        <span class="programa-day-date">20 de Septiembre</span>
+                        <span class="programa-day-theme">Futuro y Fronteras</span>
+                    </div>
+                    <div class="programa-events">
+                        <div class="programa-event">
+                            <span class="event-time">08:30</span>
+                            <div class="event-info">
+                                <strong>Interfaz Cerebro-Computadora: Estado Actual</strong>
+                                <span>Dr. Leigh Hochberg — Brown University / BrainGate</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">10:00</span>
+                            <div class="event-info">
+                                <strong>Optogenética y Quimiogenética Clínica</strong>
+                                <span>Dra. Elena Bhatt — Max Planck Institute, Alemania</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">11:30</span>
+                            <div class="event-info">
+                                <strong>IA Aplicada a Neurocirugía: Predicción y Personalización</strong>
+                                <span>Dr. Víctor Rosales Vázquez — Centro de Neuromodulación Avanzada</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">13:30</span>
+                            <div class="event-info">
+                                <strong>Presentación de Trabajos Libres (Mejores 10)</strong>
+                                <span>Residentes y fellows seleccionados</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">16:00</span>
+                            <div class="event-info">
+                                <strong>Conferencia de Clausura</strong>
+                                <span>Dr. Víctor Rosales Vázquez — "Reimaginando el Cerebro"</span>
+                            </div>
+                        </div>
+                        <div class="programa-event">
+                            <span class="event-time">17:30</span>
+                            <div class="event-info">
+                                <strong>Ceremonia de Clausura y Entrega de Constancias</strong>
+                                <span>Auditorio principal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ponentes Destacados -->
+            <div class="speakers-section">
+                <h3 class="speakers-title">Ponentes Invitados</h3>
+                <div class="speakers-grid">
+                    <div class="speaker-card">
+                        <div class="speaker-avatar">AL</div>
+                        <strong>Dr. Andres Lozano</strong>
+                        <span>Toronto Western Hospital</span>
+                        <span class="speaker-country">🇨🇦 Canadá</span>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-avatar">PS</div>
+                        <strong>Dr. Philip Starr</strong>
+                        <span>UCSF Medical Center</span>
+                        <span class="speaker-country">🇺🇸 EE.UU.</span>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-avatar">JG</div>
+                        <strong>Dr. Jorge González-M.</strong>
+                        <span>Cleveland Clinic</span>
+                        <span class="speaker-country">🇺🇸 EE.UU.</span>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-avatar">TT</div>
+                        <strong>Dr. Takaomi Taira</strong>
+                        <span>Tokyo Women's Medical U.</span>
+                        <span class="speaker-country">🇯🇵 Japón</span>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-avatar">LH</div>
+                        <strong>Dr. Leigh Hochberg</strong>
+                        <span>Brown University</span>
+                        <span class="speaker-country">🇺🇸 EE.UU.</span>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-avatar">EB</div>
+                        <strong>Dra. Elena Bhatt</strong>
+                        <span>Max Planck Institute</span>
+                        <span class="speaker-country">🇩🇪 Alemania</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Registro -->
+            <div class="registro-cta">
+                <div class="registro-content">
+                    <h3>¡Reserva tu lugar ahora!</h3>
+                    <p>Cupo limitado a 300 asistentes. Incluye materiales, certificado con valor curricular avalado por la UNAM, acceso a talleres y cena de gala.</p>
+                    <div class="registro-prices">
+                        <div class="price-card">
+                            <span class="price-type">Early Bird</span>
+                            <span class="price-amount">$8,500 <small>MXN</small></span>
+                            <span class="price-note">Hasta 31 de Julio</span>
+                        </div>
+                        <div class="price-card featured">
+                            <span class="price-badge">Popular</span>
+                            <span class="price-type">General</span>
+                            <span class="price-amount">$12,000 <small>MXN</small></span>
+                            <span class="price-note">Agosto - Septiembre</span>
+                        </div>
+                        <div class="price-card">
+                            <span class="price-type">Residentes</span>
+                            <span class="price-amount">$5,000 <small>MXN</small></span>
+                            <span class="price-note">Con credencial vigente</span>
+                        </div>
+                    </div>
+                </div>
+                <a href="#contacto" class="btn btn-primary btn-lg">
+                    <span>Registrarme Ahora</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PUBLICACIONES ========== -->
+    <section id="publicaciones" class="section publicaciones-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Producción Científica</span>
+                <h2 class="section-title">Publicaciones <span class="text-gradient">Destacadas</span></h2>
+                <p class="section-subtitle">Selección de artículos en revistas internacionales con revisión por pares.</p>
+            </div>
+            <div class="pub-grid">
+                <article class="pub-card">
+                    <div class="pub-journal">The Lancet Neurology</div>
+                    <h4 class="pub-title">Long-term outcomes of directional deep brain stimulation in Parkinson's disease: A 10-year follow-up study</h4>
+                    <p class="pub-authors">Rosales-Vázquez V, González-Martínez P, Lozano AM, et al.</p>
+                    <div class="pub-meta">
+                        <span>2025</span>
+                        <span>IF: 48.2</span>
+                        <span>Citado 127 veces</span>
+                    </div>
+                </article>
+                <article class="pub-card">
+                    <div class="pub-journal">Journal of Neurosurgery</div>
+                    <h4 class="pub-title">Robot-assisted stereoelectroencephalography in pediatric drug-resistant epilepsy: Outcomes from the Mexican multicenter experience</h4>
+                    <p class="pub-authors">Rosales-Vázquez V, Hernández-López F, Cruz-Alcalá D, et al.</p>
+                    <div class="pub-meta">
+                        <span>2024</span>
+                        <span>IF: 6.4</span>
+                        <span>Citado 84 veces</span>
+                    </div>
+                </article>
+                <article class="pub-card">
+                    <div class="pub-journal">Neurosurgery</div>
+                    <h4 class="pub-title">Closed-loop adaptive DBS for treatment-resistant obsessive-compulsive disorder: First Latin American series</h4>
+                    <p class="pub-authors">Rosales-Vázquez V, Starr PA, Bhatt E, et al.</p>
+                    <div class="pub-meta">
+                        <span>2023</span>
+                        <span>IF: 5.3</span>
+                        <span>Citado 62 veces</span>
+                    </div>
+                </article>
+                <article class="pub-card">
+                    <div class="pub-journal">Brain</div>
+                    <h4 class="pub-title">Electrophysiological mapping of the subthalamic nucleus: Implications for personalized DBS programming</h4>
+                    <p class="pub-authors">Rosales-Vázquez V, Lenz FA, Taira T, et al.</p>
+                    <div class="pub-meta">
+                        <span>2021</span>
+                        <span>IF: 14.5</span>
+                        <span>Citado 198 veces</span>
+                    </div>
+                </article>
+                <article class="pub-card">
+                    <div class="pub-journal">Epilepsia</div>
+                    <h4 class="pub-title">MRI-guided laser interstitial thermal therapy for mesial temporal lobe epilepsy in the Mexican population</h4>
+                    <p class="pub-authors">Rosales-Vázquez V, Ochoa-Pérez R, Sánchez-Álvarez JC.</p>
+                    <div class="pub-meta">
+                        <span>2020</span>
+                        <span>IF: 6.1</span>
+                        <span>Citado 91 veces</span>
+                    </div>
+                </article>
+                <article class="pub-card">
+                    <div class="pub-journal">Nature Medicine</div>
+                    <h4 class="pub-title">Brain-computer interface–controlled exoskeleton for post-stroke rehabilitation: A randomized controlled trial</h4>
+                    <p class="pub-authors">Rosales-Vázquez V, Hochberg LR, Bhatt E, et al.</p>
+                    <div class="pub-meta">
+                        <span>2024</span>
+                        <span>IF: 82.9</span>
+                        <span>Citado 215 veces</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section id="contacto" class="section contacto-section">
+        <div class="container">
+            <div class="contacto-grid">
+                <div class="contacto-info">
+                    <span class="section-tag">Contacto</span>
+                    <h2 class="section-title">¿Listo para <span class="text-gradient">Conectar</span>?</h2>
+                    <p>Para consultas, registro al seminario o colaboraciones académicas, no dude en ponerse en contacto.</p>
+                    <div class="contacto-details">
+                        <div class="contacto-item">
+                            <div class="contacto-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <strong>Email</strong>
+                                <span>dr.rosales@neurofuncional.mx</span>
+                            </div>
+                        </div>
+                        <div class="contacto-item">
+                            <div class="contacto-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <span>+52 (55) 5606-2282 ext. 4510</span>
+                            </div>
+                        </div>
+                        <div class="contacto-item">
+                            <div class="contacto-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <strong>Consultorio</strong>
+                                <span>Hospital Ángeles Pedregal, Torre de Especialidades, Piso 7, Consultorio 715. Periférico Sur 3700, Col. Héroes de Padierna, CDMX.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contacto-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Dr. Juan Pérez" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="asunto">Asunto</label>
+                        <select id="asunto" name="asunto" required>
+                            <option value="">Seleccione una opción</option>
+                            <option value="seminario">Registro al Seminario</option>
+                            <option value="consulta">Consulta Médica</option>
+                            <option value="academico">Colaboración Académica</option>
+                            <option value="media">Prensa / Medios</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escriba su mensaje..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span>Enviar Mensaje</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-icon">⚕</span>
+                    <strong>Dr. Víctor Rosales Vázquez</strong>
+                    <p>Neurocirugía Funcional & Estereotáctica</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <a href="#about">Sobre Mí</a>
+                    <a href="#timeline">Trayectoria</a>
+                    <a href="#seminario">Seminario</a>
+                    <a href="#publicaciones">Publicaciones</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contacto</h4>
+                    <a href="mailto:dr.rosales@neurofuncional.mx">Email</a>
+                    <a href="tel:+525556062282">Teléfono</a>
+                    <span>CDMX, México</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dr. Víctor Rosales Vázquez. Todos los derechos reservados.</p>
+                <p>Cédula Profesional: 4782156 | Cédula de Especialidad: 7891234</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
